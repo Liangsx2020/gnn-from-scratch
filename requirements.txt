@@ -1,0 +1,8 @@
+# Part 1: Basics
+networkx
+numpy
+matplotlib
+
+# Part 2: PyTorch + PyG
+torch>=2.0
+torch_geometric>=2.4
